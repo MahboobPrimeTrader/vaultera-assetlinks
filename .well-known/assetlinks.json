@@ -1,0 +1,24 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.vaultera",
+      "sha256_cert_fingerprints": [
+        "70edf8f9594d9981b184a4f1d8db27cac06a14ad2ee72654a05b216dab578c9f",
+        "4f24cae77cde55eb4d242b31037ec1974651a75f2e1e23faede3cefd2b3df5a7"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.vaultera",
+      "sha256_cert_fingerprints": [
+        "70edf8f9594d9981b184a4f1d8db27cac06a14ad2ee72654a05b216dab578c9f",
+        "4f24cae77cde55eb4d242b31037ec1974651a75f2e1e23faede3cefd2b3df5a7"
+      ]
+    }
+  }
+]
